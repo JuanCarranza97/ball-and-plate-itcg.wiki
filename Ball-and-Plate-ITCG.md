@@ -10,8 +10,13 @@ The next image shows work principle for touch screen, we took it from [4-Wire-To
 ## How to test it?
 For this we make an [arduino code](https://github.com/JuanCarranza97/ball-and-plate-itcg/tree/master/serial_conection/arduino_extension/arduino_code), where we did and take it by entering some commands by arduino serial port.
 
-These are the available commands,an example and a little explication about them:
+These are the available commands, an example and a little explication about them:
 * sX,T - Get touch screen data X times each T (in milliseconds) with filter and counterout
+   * Example: s10,100 (Get 10 touch screen positions applying the filter and counterout each 100 milliseconds)
+* wX,T - Get touch screen data X times each T (in milliseconds) without filter and counterout
+   * Example: s10,100 (Get 10 touch screen position each 100 milliseconds)
+* aX,D - Get A0-A1 analogInput X times each T (in milliseconds)
+   * Example: a11,250 (Get 11 A0-A1 analog read each 250 milliseconds)
 
 ![Imagen 1](https://github.com/JuanCarranza97/ball-and-plate-itcg/blob/master/screen_info.png)
 
